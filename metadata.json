@@ -1,0 +1,7 @@
+{
+  "name": "Spookie Sneakers",
+  "description": "A premium e-commerce platform for sneaker enthusiasts featuring a sleek dark aesthetic and a comprehensive admin management system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
